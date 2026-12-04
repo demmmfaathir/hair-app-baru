@@ -18,7 +18,7 @@ from rules import DISCLAIMER, LABEL_ID, get_recommendations
 
 MODEL_DIR = Path(__file__).parent / "model"
 IMG = (224, 224)
-THRESH = 0.60       # di bawah ini dianggap CNN kurang yakin
+THRESH = 0.80       # di bawah ini dianggap CNN kurang yakin
 GATE_THRESH = 0.5   # naikkan kalau yang bukan rambut masih lolos, turunkan kalau foto rambut asli ditolak
 REQUIRE_TOP_POS = True  # lolos hanya kalau prompt paling cocok adalah prompt rambut
 GROUP_THRESH = 0.30     # skor "banyak orang" di atas ini ditolak (turunkan kalau foto grup masih lolos,
